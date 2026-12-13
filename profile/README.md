@@ -40,6 +40,6 @@ Open [B12](https://theory-parking.web.app/?space=B12) and compare its paid sessi
 | Austin McKee | Software Engineer |
 | Ryan Dean Kirkpatrick | Software Engineer |
 
-[Portland State profiled Omar and the venture](https://insideportlandstate.pdx.edu/2021/02/24/portland-state-student-entrepreneur-creates-app-to-make-parking-easier/) and [covered Raedam at Demo Day](https://www.pdx.edu/news/cube-program-provides-launchpad-student-entrepreneurs).
+[Omar’s account of building Raedam](https://raedam-front-facing-website.web.app/#story) · [Portland Inno and university coverage](https://raedam-front-facing-website.web.app/#press) · [Company history](https://github.com/raedamco/Front-Facing-Website/wiki/Origins)
 
 [Architecture](https://github.com/raedamco/Front-Facing-Website/wiki/Architecture) · [Build and test locally](https://github.com/raedamco/Front-Facing-Website/wiki/Provisioning) · [What’s been verified](https://github.com/raedamco/Front-Facing-Website/wiki/Verification) · [Website source](https://github.com/raedamco/Front-Facing-Website)
