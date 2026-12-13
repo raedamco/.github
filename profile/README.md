@@ -1,21 +1,21 @@
 # Raedam · Parking, space by space
 
-**Where should you park for a meeting at Portland State?** Raedam was a Portland startup that set out to help drivers decide before leaving home. A driver could compare rates and walking times, then find an open space by the stairs. Garage staff could see where the sensor readings and paid sessions disagreed.
+**A 30-minute search for parking nearly cost Omar Waked his chemistry final.** He arrived late for the exam at Portland State University. He started Raedam to help drivers find an open space close to their destination before leaving home.
 
 [**Explore Raedam**](https://raedam-front-facing-website.web.app/) · [Try enforcement](https://theory-parking.web.app/) · [Open operations](https://raedam-internal.web.app/) · [Sensor lab](https://raedam-front-facing-website.web.app/lab/) · [Read the wiki](https://github.com/raedamco/Front-Facing-Website/wiki)
 
 [![Finding B12, from the iPhone garage finder to the office dashboards](https://raw.githubusercontent.com/raedamco/Front-Facing-Website/main/docs/raedam.gif)](https://raedam-front-facing-website.web.app/media/raedam.mp4)
 
-**[Watch Finding B12 (1:13)](https://raedam-front-facing-website.web.app/media/raedam.mp4)** · [Read the walkthrough](https://github.com/raedamco/Front-Facing-Website/blob/main/docs/tour.md) · [Captions](https://raedam-front-facing-website.web.app/media/raedam.srt)
+**[Watch Finding B12](https://raedam-front-facing-website.web.app/media/raedam.mp4)** · [Read the walkthrough](https://github.com/raedamco/Front-Facing-Website/blob/main/docs/tour.md) · [Captions](https://raedam-front-facing-website.web.app/media/raedam.srt)
 
-The closest garage is a four-minute walk and costs $3.50 an hour. Riverplace is eight minutes away on foot, has 36 openings and costs $2 an hour. Follow the driver to B12 on Level 2, then see why the office has just four spaces to check among 30 occupied.
+The film imagines how that trip could have gone with Raedam. A student heading to a chemistry final chooses Riverplace Garage for its four-minute walk to campus and 36 open spaces. Follow the student to B12 by the stairs on Level 2, then step into the garage office to see why just four of the 30 occupied spaces need a check.
 
-[Finding B12](https://raedam-front-facing-website.web.app/media/raedam.mp4) combines [licensed footage](https://raedam-front-facing-website.web.app/credits.txt) with an iOS Simulator recording and staff dashboard captures. The demos use independent sample records. A 45-minute visit ends with a $1.50 receipt and no real charge.
+[Finding B12](https://raedam-front-facing-website.web.app/media/raedam.mp4) combines [licensed footage](https://raedam-front-facing-website.web.app/credits.txt) with an iOS Simulator recording and staff dashboard captures. The demos use independent sample records. At checkout, the driver sees a $1.50 receipt for 45 simulated minutes of parking. No money changes hands.
 
 | | | | |
 |:---:|:---:|:---:|:---:|
 | [![B12 on an iPhone](https://raw.githubusercontent.com/raedamco/Front-Facing-Website/main/docs/driver.webp)](https://raedam-front-facing-website.web.app/media/driver.mp4) | [![Occupancy across three floors](https://raw.githubusercontent.com/raedamco/Front-Facing-Website/main/docs/admin.webp)](https://raedam-front-facing-website.web.app/media/admin.mp4) | [![A console review](https://raw.githubusercontent.com/raedamco/Front-Facing-Website/main/docs/enforcement.webp)](https://raedam-front-facing-website.web.app/media/enforcement.mp4) | [![Sensor demonstration](https://raw.githubusercontent.com/raedamco/Front-Facing-Website/main/docs/sensor.webp)](https://raedam-front-facing-website.web.app/media/sensor.mp4) |
-| **[Park](https://github.com/raedamco/Apps)** · Compare prices and choose a space on the floor plan. | **[Manage](https://github.com/raedamco/Admin-Website)** · Find the floor with 19 openings or check a sensor battery. | **[Review](https://github.com/raedamco/Software)** · A space remains occupied after its session ends. | **[Detect](https://github.com/raedamco/Firmware)** · Compare light, echo and paired readings. |
+| **[Park](https://github.com/raedamco/Apps)** · Find the shortest walk and choose an open space. | **[Manage](https://github.com/raedamco/Admin-Website)** · Find the floor with 19 openings or check a sensor battery. | **[Review](https://github.com/raedamco/Software)** · A space remains occupied after its session ends. | **[Detect](https://github.com/raedamco/Firmware)** · Compare light, echo and paired readings. |
 
 ## Would the sensor catch a ten-minute stop?
 
@@ -29,7 +29,7 @@ Open [B12](https://theory-parking.web.app/?space=B12) and compare its paid sessi
 
 ## The original team
 
-Omar Waked spent [half an hour searching for parking](https://www.pdx.edu/news/cube-program-provides-launchpad-student-entrepreneurs) at Portland State. He got to his [chemistry final late and nearly missed it](https://insideportlandstate.pdx.edu/2021/02/24/portland-state-student-entrepreneur-creates-app-to-make-parking-easier/). That experience sparked Raedam.
+Portland State covered [the search for parking that started Raedam](https://www.pdx.edu/news/cube-program-provides-launchpad-student-entrepreneurs) and [how Omar turned his experience into a student venture](https://insideportlandstate.pdx.edu/2021/02/24/portland-state-student-entrepreneur-creates-app-to-make-parking-easier/).
 
 | Original team | Role |
 | --- | --- |
